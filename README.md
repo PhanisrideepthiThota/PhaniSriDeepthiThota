@@ -39,7 +39,7 @@ A Python analysis of sales, profit trends, customer behavior, and business perfo
 **Databases**  
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 
-**AI & Machine Learning**  
+**AI & Agent Development**  
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph" />
 
 **Developer Tools**  
