@@ -36,6 +36,12 @@ A Python analysis of sales, profit trends, customer behavior, and business perfo
 **AI and data:** LangChain, LangGraph, scikit-learn, Pandas, NumPy  
 **Databases:** SQLite, MySQL
 
+## GitHub Activity
+
+[![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=PhanisrideepthiThota&theme=github-compact&hide_border=true&area=true)](https://github.com/PhanisrideepthiThota)
+
+[View all contributions](https://github.com/PhanisrideepthiThota?tab=overview&from=2026-01-01&to=2026-12-31)
+
 ## Currently Building
 
 - [Java DSA Journey](https://github.com/PhanisrideepthiThota/java-dsa-journey)
