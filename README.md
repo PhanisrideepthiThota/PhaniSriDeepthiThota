@@ -16,11 +16,6 @@ Eight hands-on projects covering LLM routing, human-in-the-loop tool use, RAG, L
 
 [Explore the repository](https://github.com/PhanisrideepthiThota/agentic-ai-practicals)
 
-### Parkinson Disease Detection
-A bimodal ML and deep learning system for early Parkinson's detection using voice measurements and handwriting analysis.
-
-[View project](https://github.com/PhanisrideepthiThota/Parkinson-Detection)
-
 ### Ride Analytics Dashboard
 A full-stack dashboard for exploring ride and driver data through interactive views and SQL-backed analytics.
 
