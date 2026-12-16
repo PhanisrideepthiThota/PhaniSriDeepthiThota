@@ -110,7 +110,11 @@ def render_svg(activity, percentages, updated):
         ring = " ".join(point(angle, RADIUS * level) for _, angle in axes)
         parts.append(f'<polygon points="{ring}" fill="none" stroke="#30363d" stroke-width="1"/>')
     for _, angle in axes:
-        parts.append(f'<line x1="{CENTER_X}" y1="{CENTER_Y}" x2="{point(angle, RADIUS).replace(",", " y2=")}" stroke="#30363d" stroke-width="1"/>')
+        x2, y2 = point(angle, RADIUS).split(",")
+        parts.append(
+            f'<line x1="{CENTER_X}" y1="{CENTER_Y}" x2="{x2}" y2="{y2}" '
+            'stroke="#30363d" stroke-width="1"/>'
+        )
 
     values = " ".join(
         point(angle, RADIUS * percentages[name] / 100)
