@@ -35,10 +35,6 @@ A Python analysis of sales, profit trends, customer behavior, and business perfo
 - [Python DSA Journey](https://github.com/PhanisrideepthiThota/python-dsa-journey)
 - [AI-Powered E-Commerce Recommendation System](https://github.com/PhanisrideepthiThota/ai-powered-ecommerce-recommendation-system)
 
-## GitHub Activity
-
-[View my contribution calendar and recent activity](https://github.com/PhanisrideepthiThota?tab=overview)
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phani-sri-deepthi-thota-a16184291/)
