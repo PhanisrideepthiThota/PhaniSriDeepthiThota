@@ -18,9 +18,9 @@ A Python analysis of sales, profit trends, customer behavior, and business perfo
 ## GitHub Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-overview-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-overview-light.svg">
-  <img src="./assets/activity-overview-dark.svg" alt="GitHub activity overview for commits, code reviews, issues, and pull requests over the last 365 days" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhanisrideepthiThota/PhaniSriDeepthiThota/main/assets/activity-overview-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhanisrideepthiThota/PhaniSriDeepthiThota/main/assets/activity-overview-light.svg">
+  <img src="https://raw.githubusercontent.com/PhanisrideepthiThota/PhaniSriDeepthiThota/main/assets/activity-overview-dark.svg" alt="GitHub activity overview for commits, code reviews, issues, and pull requests over the last 365 days" width="100%">
 </picture>
 
 *Updated daily from your GitHub contribution activity.*
