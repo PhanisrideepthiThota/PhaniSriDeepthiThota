@@ -1,48 +1,38 @@
-# Hi, I'm Phani Sri Deepthi Thota
+# Phani Sri Deepthi Thota
 
-**Computer Science student | Software Developer | Applied AI and Machine Learning Enthusiast**
+**Computer Science Student · Software Developer · Applied AI**
 
-I build practical software across Agentic AI, machine learning, full-stack development, and data analytics. I enjoy turning ideas into working systems and documenting what I learn along the way.
+I build practical projects in AI, web development, and data analytics. I’m focused on strengthening my software engineering skills and creating useful, well-documented applications.
 
-- Building hands-on experiments with **LLMs, LangChain, LangGraph, RAG, and FastAPI**
-- Developing full-stack applications with **React, Node.js, Express, and SQL**
-- Exploring **Python, Java, DSA, data analysis, and machine learning**
-- Open to **entry-level software developer opportunities**
+- Exploring LLM applications, RAG, and AI agents
+- Building web applications and data-driven tools
+- Practicing programming and problem-solving with Python and Java
+- Open to entry-level software development opportunities
 
-## Featured Work
+## Selected Projects
 
-### Agentic AI Experiments
-Eight hands-on projects covering LLM routing, human-in-the-loop tool use, RAG, LangGraph self-correction, multi-agent collaboration, external APIs, and FastAPI deployment.
+**[Agentic AI Practicals](https://github.com/PhanisrideepthiThota/agentic-ai-practicals)**  
+Eight Python projects exploring LLM routing, tool use, retrieval-augmented generation, multi-agent workflows, and API deployment.
 
-[Explore the repository](https://github.com/PhanisrideepthiThota/agentic-ai-practicals)
+**[Ride Analytics Dashboard](https://github.com/PhanisrideepthiThota/ride-analytics-dashboard)** · [Live demo](https://ride-analytics-dashboard.vercel.app)  
+A full-stack dashboard for exploring ride and driver data with interactive analytics.
 
-### Ride Analytics Dashboard
-A full-stack dashboard for exploring ride and driver data through interactive views and SQL-backed analytics.
+**[E-Commerce Performance Analysis](https://github.com/PhanisrideepthiThota/ecommerce-performance-analysis)**  
+A Python analysis of sales, profit trends, customer behavior, and business performance.
 
-[Repository](https://github.com/PhanisrideepthiThota/ride-analytics-dashboard) · [Live demo](https://ride-analytics-dashboard.vercel.app)
+## Skills
 
-### E-Commerce Performance Analysis
-A Python-based business case study uncovering profit trends, customer concentration, category performance, and sales target gaps.
+**Languages:** Python, Java, JavaScript, SQL  
+**AI and data:** LangChain, LangGraph, scikit-learn, Pandas, NumPy  
+**Web:** React, Node.js, Express, FastAPI  
+**Tools and databases:** Git, GitHub, SQLite, MySQL
 
-[View project](https://github.com/PhanisrideepthiThota/ecommerce-performance-analysis)
-
-## Tech Stack
-
-**Languages** — Java, Python, JavaScript, SQL
-
-**AI and Data** — LangChain, LangGraph, RAG, Groq, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
-
-**Web Development** — React, Vite, Node.js, Express, FastAPI
-
-**Databases and Tools** — MySQL, SQLite, ChromaDB, Git, GitHub, VS Code, IntelliJ IDEA
-
-## Learning and Building
+## Currently Building
 
 - [Java DSA Journey](https://github.com/PhanisrideepthiThota/java-dsa-journey)
 - [Python DSA Journey](https://github.com/PhanisrideepthiThota/python-dsa-journey)
 - [AI-Powered E-Commerce Recommendation System](https://github.com/PhanisrideepthiThota/ai-powered-ecommerce-recommendation-system)
 
-## Connect
+## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phani-sri-deepthi-thota-a16184291/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PhanisrideepthiThota)
+[LinkedIn](https://www.linkedin.com/in/phani-sri-deepthi-thota-a16184291/) · [GitHub](https://github.com/PhanisrideepthiThota)
