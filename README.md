@@ -15,15 +15,7 @@ An interactive dashboard for exploring ride and driver data.
 **[E-Commerce Performance Analysis](https://github.com/PhanisrideepthiThota/ecommerce-performance-analysis)**  
 A Python analysis of sales, profit trends, customer behavior, and business performance.
 
-## GitHub Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhanisrideepthiThota/PhaniSriDeepthiThota/main/assets/activity-overview-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhanisrideepthiThota/PhaniSriDeepthiThota/main/assets/activity-overview-light.svg">
-  <img src="https://raw.githubusercontent.com/PhanisrideepthiThota/PhaniSriDeepthiThota/main/assets/activity-overview-dark.svg" alt="GitHub activity overview for commits, code reviews, issues, and pull requests over the last 365 days" width="100%">
-</picture>
-
-*Updated daily from your GitHub contribution activity.*
 
 ## Skills
 
